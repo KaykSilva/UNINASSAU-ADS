@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Previsão do Tempo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="src/images/luiz.jpeg" type="image/jpeg" />
+  </head>
+  
+  <body class="bg-sky-100 min-h-screen flex items-center justify-center p-6">
+    <div class="max-w-4xl w-full space-y-6">
+    
+      <div class="flex justify-center items-center gap-2">
+        <input
+          id="city-input"
+          type="text"
+          placeholder="Digite uma cidade"
+          class="p-2 rounded-lg border border-gray-300"
+        />
+        <button
+          id="search-btn"
+          class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600"
+        >
+          Buscar
+        </button>
+      </div>
+
+    
+      <div id="loading" class="text-center text-gray-500 hidden">
+        <div class="flex justify-center flex-col items-center">
+          <img src="src/images/mew.gif" alt="Loading" class="w-24"/>
+          <h1>Carregando...</h1>
+        </div>
+      </div>
+
+
+      <div
+        id="main-card"
+        class="bg-white rounded-2xl shadow-md p-6 text-center"
+      >
+        <h1 id="city-name" class="text-xl font-semibold">...</h1>
+        <p id="city-region" class="text-sm text-gray-500">...</p>
+        <div class="flex flex-col items-center mt-4">
+          <span id="weather-icon" class="text-6xl">☀️</span>
+          <div id="temperature" class="text-5xl font-bold mt-2">--°</div>
+          <div id="feels-like" class="text-gray-600">Sensação --°</div>
+          <div id="weather-desc" class="text-lg text-yellow-500 mt-2">--</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./src/js/index.js"></script>
+  </body>
+</html>
